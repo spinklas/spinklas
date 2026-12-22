@@ -22,13 +22,19 @@
 - **Works Everywhere:** Optimized for laptops, phones, tablets, and classroom smartboards.
 
 ---
+## 🔗 Links & Directories
 
-## 🔗 Links & Contact
-
-- 🌐 Website: [https://spinklas.com](https://spinklas.com/)
+- 🌐 Website: [https://spinklas.com/](https://spinklas.com/)
+- 🇩🇪 Deutsch: [https://spinklas.com/de/](https://spinklas.com/de/)
 - 📝 Changelog: [https://spinklas.com/changelog/](https://spinklas.com/changelog/)
-- ✍️ Blog: [Hashnode](https://hashnode.com/@spinklas)
-- 📧 Contact: `spinklas.official@gmail.com`
+- 📰 Substack: [https://spinklas.substack.com/](https://spinklas.substack.com/)
+- ✍️ Hashnode: [https://hashnode.com/@spinklas](https://hashnode.com/@spinklas)
+- 🚀 Product Hunt: [https://www.producthunt.com/products/spinklas](https://www.producthunt.com/products/spinklas)
+- ⭐ SaaSHub: [https://www.saashub.com/spinklas](https://www.saashub.com/spinklas)
+- 🔥 Fazier: [https://fazier.com/launches/spinklas.com](https://fazier.com/launches/spinklas.com)
+- 🧩 Uneed: [https://www.uneed.best/tool/spinklas](https://www.uneed.best/tool/spinklas)
+- 💼 Peerlist: [https://peerlist.io/spinklas](https://peerlist.io/spinklas)
+- 📧 Contact: spinklas.official@gmail.com
 <!--
 **spinklas/spinklas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
